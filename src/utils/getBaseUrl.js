@@ -1,3 +1,3 @@
 export const getBaseUrl = () => {
-    return "https://final-lebaba-backend.vercel.app";
+    return "https://backend-henna-two-84.vercel.app/";
 }
